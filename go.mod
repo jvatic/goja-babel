@@ -3,7 +3,7 @@ module github.com/jvatic/goja-babel
 go 1.26.0
 
 require (
-	github.com/dop251/goja v0.0.0-20261211211448-69b1258aead8
+	github.com/dop251/goja v0.0.0-20261212152308-d06156346660
 	github.com/stvp/assert v0.0.0-20170616060220-4bc16443988b
 )
 
