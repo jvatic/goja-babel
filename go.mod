@@ -3,12 +3,12 @@ module github.com/jvatic/goja-babel
 go 1.26.0
 
 require (
-	github.com/dop251/goja v0.0.0-20261216192833-0377b74bf6f1
+	github.com/dop251/goja v0.0.0-20261217132333-11dd17a8cc3e
 	github.com/stvp/assert v0.0.0-20170616060220-4bc16443988b
 )
 
 require (
-	github.com/dlclark/regexp2/v2 v2.14.0 // indirect
+	github.com/dlclark/regexp2/v2 v2.15.0 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	github.com/kr/pretty v0.3.0 // indirect
