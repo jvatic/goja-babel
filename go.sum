@@ -1,10 +1,10 @@
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
-github.com/dlclark/regexp2/v2 v2.16.1 h1:jyhnfv1e//R3oKu5I35hx2k3BdCHfz/KpW6+B/a5WrY=
-github.com/dlclark/regexp2/v2 v2.16.1/go.mod h1:avUrQvPaLz2DrFNHJF0taWAFFX2C1GMSSoeiqFjcBmU=
-github.com/dop251/goja v0.0.0-20261224144934-61795315d335 h1:ZIsg2hp/jSOp2qw3oG9EQckc9kJhpE24/BOyx79tnsU=
-github.com/dop251/goja v0.0.0-20261224144934-61795315d335/go.mod h1:L1yoLBco9M3b2Gdh1UZHg+BIePeAdV1bwknaLLxAgoc=
+github.com/dlclark/regexp2/v2 v2.16.2 h1:P1XnX0qIUaqkMW/qq+FQG38AYC6jrqsYmHmRrlZq36A=
+github.com/dlclark/regexp2/v2 v2.16.2/go.mod h1:avUrQvPaLz2DrFNHJF0taWAFFX2C1GMSSoeiqFjcBmU=
+github.com/dop251/goja v0.0.0-20261226171746-ff1e3ab0dc87 h1:oBuckGxdA53gJCrjI5noAhmJ//HuBIrgXt0LgfKbkNA=
+github.com/dop251/goja v0.0.0-20261226171746-ff1e3ab0dc87/go.mod h1:L1yoLBco9M3b2Gdh1UZHg+BIePeAdV1bwknaLLxAgoc=
 github.com/go-sourcemap/sourcemap v2.1.4+incompatible h1:a+iTbH5auLKxaNwQFg0B+TCYl6lbukKPc7b5x0n1s6Q=
 github.com/go-sourcemap/sourcemap v2.1.4+incompatible/go.mod h1:F8jJfvm2KbVjc5NqelyYJmf/v5J0dwNLS2mL4sNA1Jg=
 github.com/goccy/go-yaml v1.19.2 h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=
